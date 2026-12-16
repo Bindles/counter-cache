@@ -1,0 +1,13 @@
+[package]
+name = "counter-cache"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+authors = ["Bindles"]
+description = "Counter caches shaped like counter_culture: configs, increment and decrement, conditional counters and rebuilds."
+repository = "https://github.com/Bindles/counter-cache"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/counter-cache"
+readme = "README.md"
+keywords = ["rustports", "rust", "rails"]
+categories = ["development-tools"]
